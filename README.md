@@ -1,0 +1,2 @@
+# Negaresh
+The Negarash project is a simple fine-tuning of the Gemma-3-4B model aimed at improving the application of Persian writing rules on Persian texts. The scope is limited, focusing mainly on the learning process rather than achieving optimal results
